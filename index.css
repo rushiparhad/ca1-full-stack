@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* White space between rows */
+}
+
+.row {
+    width: 100%;
+    display: flex;
+}
+
+.row-1 {
+    background: #3a08df;
+    height: 25vh;
+}
+
+.row-2 {
+    background: #f0c401;
+    height: 25vh;
+}
+
+.row-3 {
+    background: #06e606;
+    height: 25vh;
+}
+
+.row-4 {
+    background: #b60c0c;
+    height: 25vh;
+}
+
+/* Row 1: two columns with separation */
+.row-1 .col-1 {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    border-right: 10px solid #fff;
+}
+.row-1 .col-1:last-child {
+    border-right: none;
+}
+
+/* Row 2: single column */
+.row-2 .col {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+
+/* Row 3: three columns with separation */
+.col-3 {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    border-right: 10px solid #fff;
+}
+.row-3 .col-3:last-child {
+    border-right: none;
+}
+
+/* Row 4: four columns with separation */
+.col-4 {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    border-right: 10px solid #fff;
+}
+.row-4 .col-4:last-child {
+    border-right: none;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .row-1, .row-3, .row-4 {
+        flex-direction: column;
+        height: auto;
+    }
+    .col-1, .col-3, .col-4 {
+        border-right: none;
+        border-bottom: 10px solid #fff;
+    }
+    .row-1 .col-1:last-child,
+    .row-3 .col-3:last-child,
+    .row-4 .col-4:last-child {
+        border-bottom: none;
+    }
